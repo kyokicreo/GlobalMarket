@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto";
+  color: aliceblue;
+  font-weight: 300;
+  text-align: center;
+}
+
+body {
+  background-color: rgb(0, 140, 255);
+}
+
+.card {
+  border: 2px solid whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 700px;
+  min-height: 600px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.box{
+  width: 1000px;
+  margin: 0 auto;
+}
+
+#container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.all{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
